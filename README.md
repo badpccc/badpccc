@@ -2,7 +2,7 @@
 
 **Java Developer · Backend Development**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 
 I'm a developer based in Brazil, focused on building Java applications and developing a strong foundation in backend engineering. I enjoy turning programming concepts into practical projects, with an emphasis on clear code, business logic and data persistence.
 
@@ -11,7 +11,7 @@ I'm a developer based in Brazil, focused on building Java applications and devel
 | Area | Technologies |
 | :--- | :--- |
 | Backend | Java, Spring Boot |
-| Persistence | MySQL, Spring Data JPA, SQL |
+| Persistence | MySQL, PostgreSQL, Spring Data JPA, SQL |
 | Tools | Git, GitHub, Maven, IntelliJ IDEA |
 
 ## Featured projects
