@@ -1,4 +1,4 @@
-# Hello There!.
+# Hello There!
 
 **Java Developer · Backend Development**
 
