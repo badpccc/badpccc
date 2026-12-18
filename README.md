@@ -1,12 +1,10 @@
-# Hi, I'm João.
+# Hello There!.
 
 **Java Developer · Backend Development**
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 
 I'm a developer based in Brazil, focused on building Java applications and developing a strong foundation in backend engineering. I enjoy turning programming concepts into practical projects, with an emphasis on clear code, business logic and data persistence.
-
-I'm currently looking for Junior Java Developer and Trainee opportunities.
 
 ## Technologies
 
